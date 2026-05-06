@@ -1,0 +1,50 @@
+[project]
+name = "python-learning-program"
+version = "0.1.0"
+description = "A beginner-first Python practice curriculum with stable repository conventions"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [
+    {name = "Python Learning Program", email = "learn@example.com"}
+]
+keywords = ["python", "learning", "education", "curriculum"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Education",
+]
+
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.8.0",
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+pylearn = "pylearn.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["lessons"]
+python_files = ["test_*.py"]
+norecursedirs = ["solutions", ".pylearn", ".git", ".venv", "build", "dist"]
+
+[tool.ruff]
+target-version = "py312"
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "C4", "SIM"]
+ignore = ["E501"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: A function returns a value using the `return` keyword.
+  - level: 2
+    category: implementation
+    text: For `hello()`, use `return "Hello, World!"`. For `greet(name)`, use `return f"Hello, {name}!"`.

@@ -1,0 +1,10 @@
+hints:
+  - level: 1
+    category: concept
+    text: String methods like format(), split(), and slicing can help you manipulate strings.
+  - level: 2
+    category: implementation
+    text: 'For greet(name), use f"Hello, {name}!". For truncate(text, length), check if len(text) > length first. For count_words(text), use text.split() to get words.'
+  - level: 3
+    category: debugging
+    text: Remember that split() without arguments splits on any whitespace and removes empty strings from the result.

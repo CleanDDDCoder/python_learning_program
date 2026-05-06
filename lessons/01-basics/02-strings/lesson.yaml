@@ -1,0 +1,8 @@
+title: Strings
+unsolved_state: test-fail
+concepts:
+  - strings
+  - string-methods
+  - slicing
+difficulty: beginner
+infrastructure_tests: []

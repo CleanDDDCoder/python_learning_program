@@ -1,0 +1,13 @@
+version: 1
+tracks:
+  - id: 01-basics
+    title: Basics
+    difficulty: beginner
+    lessons:
+      - 01-functions
+      - 02-strings
+  - id: 02-functions-and-data
+    title: Functions and Data
+    difficulty: beginner
+    lessons:
+      - 01-parameters

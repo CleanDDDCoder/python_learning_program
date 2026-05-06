@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: Parameters are variables listed in the function definition that receive values when the function is called.
+  - level: 2
+    category: implementation
+    text: For add(a, b), return a + b. For multiply(a, b), return a * b. For describe_person, use an f-string like f"{name} is {age} years old.".
