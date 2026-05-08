@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: Passing a dependency in as an argument lets tests use a fake object.
+  - level: 2
+    category: implementation
+    text: Read the user's email and name, then call sender.send with the address and message.

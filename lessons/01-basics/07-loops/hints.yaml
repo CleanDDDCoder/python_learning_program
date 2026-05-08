@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: A loop can visit every item in a list or every number in a range.
+  - level: 2
+    category: implementation
+    text: Keep a total variable for the sum, and use range with a negative step for countdown.

@@ -1,0 +1,8 @@
+title: Default Arguments
+unsolved_state: test-fail
+concepts:
+  - functions
+  - defaults
+  - lists
+difficulty: beginner
+infrastructure_tests: []

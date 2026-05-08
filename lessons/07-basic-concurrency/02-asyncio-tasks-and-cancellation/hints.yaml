@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: Async tasks cooperate at await points, and cancellation is observed by awaiting the task.
+  - level: 2
+    category: implementation
+    text: asyncio.gather preserves input order, and CancelledError confirms cancellation.

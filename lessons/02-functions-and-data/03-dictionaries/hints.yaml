@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: Dictionaries map keys to values.
+  - level: 2
+    category: implementation
+    text: Use bracket lookup for email and get with a default for role counts.

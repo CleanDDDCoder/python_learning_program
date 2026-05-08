@@ -1,13 +1,10 @@
-def first_element(lst):
-    """Return the first element of a list."""
-    return lst[0]
+def first_and_last(items):
+    return [items[0], items[-1]]
 
 
-def last_element(lst):
-    """Return the last element of a list."""
-    return lst[-1]
-
-
-def length(lst):
-    """Return the length of a list."""
-    return len(lst)
+def count_even(numbers):
+    count = 0
+    for number in numbers:
+        if number % 2 == 0:
+            count += 1
+    return count

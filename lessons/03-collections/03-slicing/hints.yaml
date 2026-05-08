@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: Slices copy a range from a sequence using start and stop indexes.
+  - level: 2
+    category: implementation
+    text: The stop index is exclusive, and negative indexes can count from the end.

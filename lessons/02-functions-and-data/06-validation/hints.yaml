@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: Validation checks inputs before the rest of the function relies on them.
+  - level: 2
+    category: implementation
+    text: Compare against the lower and upper bounds, and strip text before checking emptiness.

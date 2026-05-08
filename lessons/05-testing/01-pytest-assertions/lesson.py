@@ -1,17 +1,13 @@
-# This is the learner's starting point.
-# Learn about pytest assertions and how to write effective tests.
+"""Starter code for pytest assertion practice."""
 
 
-def add(a, b):
-    """Add two numbers."""
-    return a + b
+def has_prefix(text, prefix):
+    """Return True when text starts with prefix."""
+    # Your task: make a boolean assertion-friendly helper.
+    return False
 
 
-def multiply(a, b):
-    """Multiply two numbers."""
-    return a * b
-
-
-def is_even(number):
-    """Check if a number is even."""
-    return number % 2 == 0
+def item_count(items):
+    """Return the number of items."""
+    # Your task: count the list items.
+    return 0

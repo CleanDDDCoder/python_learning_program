@@ -1,0 +1,8 @@
+title: Loops
+unsolved_state: test-fail
+concepts:
+  - loops
+  - ranges
+  - accumulation
+difficulty: beginner
+infrastructure_tests: []

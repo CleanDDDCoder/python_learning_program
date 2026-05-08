@@ -27,6 +27,22 @@ Run tests from the repository root:
 python -m pytest
 ```
 
+Starter lessons are expected to fail until you edit the lesson's `lesson.py`.
+To focus on one lesson, run:
+
+```bash
+pylearn test 01-basics/01-functions
+```
+
+The MVP includes 24 lessons across basics, functions and data, collections,
+errors and files, testing, modules/protocols/fakes, and basic concurrency.
+
 ## For Contributors
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for lesson authoring standards.
+
+Run curriculum integrity checks before proposing a lesson change:
+
+```bash
+python -m pylearn.ci.validate_yaml
+```

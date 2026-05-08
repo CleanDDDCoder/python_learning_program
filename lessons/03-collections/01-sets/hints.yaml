@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: A set keeps one copy of each distinct value.
+  - level: 2
+    category: implementation
+    text: Convert inputs to sets, then sort the final values for stable output.

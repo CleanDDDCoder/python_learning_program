@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: Exceptions let you handle special cases without changing the normal path.
+  - level: 2
+    category: implementation
+    text: Check for zero before division, and catch ValueError around int conversion.

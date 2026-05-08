@@ -1,10 +1,7 @@
 hints:
   - level: 1
-    category: concept
-    text: Parametrize your tests using @pytest.mark.parametrize to run the same test with different inputs.
+    category: testing
+    text: Parametrized tests run the same assertion against several input examples.
   - level: 2
     category: implementation
-    text: 'For is_palindrome, first clean the text: cleaned = text.lower().replace(" ", ""). Then check if cleaned == cleaned[::-1].'
-  - level: 3
-    category: debugging
-    text: 'For fizzbuzz, use modulo (%) to check divisibility: n % 3 == 0 checks if divisible by 3.'
+    text: The branch changes at a score of 70.

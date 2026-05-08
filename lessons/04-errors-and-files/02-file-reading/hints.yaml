@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: Path objects can read text files, and strings can be stripped.
+  - level: 2
+    category: implementation
+    text: Split the file into lines, strip each line, and keep the non-empty ones.

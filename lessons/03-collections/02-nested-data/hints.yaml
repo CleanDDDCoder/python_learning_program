@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: Nested data means lists and dictionaries can contain each other.
+  - level: 2
+    category: implementation
+    text: Loop through the outer list and read keys from each dictionary.

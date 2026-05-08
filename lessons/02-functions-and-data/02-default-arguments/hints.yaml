@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: Default arguments are used when the caller omits that value.
+  - level: 2
+    category: implementation
+    text: Branch when last is empty, and use list multiplication for repeated words.

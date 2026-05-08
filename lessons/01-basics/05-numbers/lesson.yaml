@@ -1,0 +1,8 @@
+title: Numbers
+unsolved_state: test-fail
+concepts:
+  - numbers
+  - arithmetic
+  - modulo
+difficulty: beginner
+infrastructure_tests: []

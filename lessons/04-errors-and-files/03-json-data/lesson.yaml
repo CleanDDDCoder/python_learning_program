@@ -1,0 +1,8 @@
+title: JSON Data
+unsolved_state: test-fail
+concepts:
+  - json
+  - dictionaries
+  - serialization
+difficulty: beginner
+infrastructure_tests: []

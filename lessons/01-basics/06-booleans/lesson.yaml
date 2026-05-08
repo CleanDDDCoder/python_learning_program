@@ -1,0 +1,8 @@
+title: Booleans
+unsolved_state: test-fail
+concepts:
+  - booleans
+  - comparisons
+  - conditionals
+difficulty: beginner
+infrastructure_tests: []

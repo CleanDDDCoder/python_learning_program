@@ -1,13 +1,13 @@
-# This is the learner's starting point.
-# Fill in the function below to make the tests pass.
+"""Starter code for the functions lesson."""
 
 
 def hello():
-    # TODO: Return the string "Hello, World!"
-    return "Hello, World!"
+    """Return a friendly hello message."""
+    # Your task: return the exact greeting expected by the tests.
+    return ""
 
 
 def greet(name):
-    # TODO: Return a greeting string for the given name.
-    # Example: greet("Alice") should return "Hello, Alice!"
-    return f"Hello, {name}!"
+    """Return a personalized greeting."""
+    # Your task: include the provided name in the greeting.
+    return name

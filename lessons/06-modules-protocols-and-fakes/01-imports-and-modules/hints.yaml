@@ -1,10 +1,7 @@
 hints:
   - level: 1
     category: concept
-    text: Python modules are files containing Python code that can be imported. Use the `import` keyword to bring them into your program.
+    text: Imports give a module access to functions and constants from another module.
   - level: 2
     category: implementation
-    text: 'For math, use import math then call math.sqrt(). For datetime, use import datetime then call datetime.datetime.now(). For random, use import random then call random.randint().'
-  - level: 3
-    category: debugging
-    text: Make sure you use the correct module name and function name. Common modules include math, datetime, random, os, json, and pathlib.
+    text: math.pi and json.loads are the standard-library tools needed here.

@@ -6,8 +6,52 @@ tracks:
     lessons:
       - 01-functions
       - 02-strings
+      - 03-lists
+      - 04-errors-and-files
+      - 05-numbers
+      - 06-booleans
+      - 07-loops
   - id: 02-functions-and-data
     title: Functions and Data
     difficulty: beginner
     lessons:
       - 01-parameters
+      - 02-default-arguments
+      - 03-dictionaries
+      - 04-tuples
+      - 05-list-comprehensions
+      - 06-validation
+  - id: 03-collections
+    title: Collections
+    difficulty: beginner
+    lessons:
+      - 01-sets
+      - 02-nested-data
+      - 03-slicing
+  - id: 04-errors-and-files
+    title: Errors and Files
+    difficulty: beginner
+    lessons:
+      - 01-exceptions
+      - 02-file-reading
+      - 03-json-data
+  - id: 05-testing
+    title: Testing
+    difficulty: intermediate
+    lessons:
+      - 01-pytest-assertions
+      - 02-pytest-parametrization
+      - 03-approximate-values
+  - id: 06-modules-protocols-and-fakes
+    title: Modules, Protocols, and Fakes
+    difficulty: intermediate
+    lessons:
+      - 01-imports-and-modules
+      - 02-dependency-injection
+      - 03-protocols
+  - id: 07-basic-concurrency
+    title: Basic Concurrency
+    difficulty: intermediate
+    lessons:
+      - 01-threads-and-queues
+      - 02-asyncio-tasks-and-cancellation

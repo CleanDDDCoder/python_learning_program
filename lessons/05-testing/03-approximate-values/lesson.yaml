@@ -1,0 +1,8 @@
+title: Approximate Values
+unsolved_state: test-fail
+concepts:
+  - pytest
+  - floating-point
+  - approx
+difficulty: intermediate
+infrastructure_tests: []

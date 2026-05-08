@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: A queue coordinates work between producers and consumers.
+  - level: 2
+    category: implementation
+    text: Use get_nowait and catch Empty so the function never waits forever.

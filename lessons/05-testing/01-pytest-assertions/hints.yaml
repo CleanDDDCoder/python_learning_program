@@ -1,10 +1,7 @@
 hints:
   - level: 1
-    category: concept
-    text: Pytest uses assertions to check if your code works correctly. Common assertions include assertEqual, assertTrue, and assertFalse.
+    category: testing
+    text: Pytest explains plain assert statements by showing the compared values.
   - level: 2
     category: implementation
-    text: To test the add function, use assertEqual(add(2, 3), 5). To test is_even, use assertTrue(is_even(4)) and assertFalse(is_even(3)).
-  - level: 3
-    category: debugging
-    text: If your tests fail, read the error message carefully - pytest shows you exactly which assertion failed and what values were expected vs actual.
+    text: Make the helper return direct values that tests can assert against.

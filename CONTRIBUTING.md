@@ -108,6 +108,9 @@ python -m pytest lessons/<track-id>/<lesson-id>
 
 # Run with verbose output
 python -m pytest -v lessons/<track-id>/<lesson-id>
+
+# Run full curriculum integrity checks, including solved-state overlay
+python -m pylearn.ci.validate_yaml
 ```
 
 ## CLI Commands

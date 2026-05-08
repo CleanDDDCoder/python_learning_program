@@ -1,12 +1,7 @@
-def greet(name):
-    return f"Hello, {name}!"
+def normalize_name(name):
+    return name.strip().title()
 
 
-def truncate(text, length):
-    if len(text) <= length:
-        return text
-    return text[:length] + "..."
-
-
-def count_words(text):
-    return len(text.split())
+def initials(full_name):
+    first, last = full_name.split()
+    return first[0].upper() + last[0].upper()

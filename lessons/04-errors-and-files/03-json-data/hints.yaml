@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: JSON text can be converted to and from Python dictionaries.
+  - level: 2
+    category: implementation
+    text: The json module has loads for reading and dumps for writing.

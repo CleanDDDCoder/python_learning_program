@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: Raise an exception when a function cannot honor its contract.
+  - level: 2
+    category: implementation
+    text: Check the number before returning, and catch KeyError for lookup.

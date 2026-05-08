@@ -1,9 +1,5 @@
-def add(a, b):
-    return a + b
-
-
-def multiply(a, b):
-    return a * b
+def add(left, right):
+    return left + right
 
 
 def describe_person(name, age):

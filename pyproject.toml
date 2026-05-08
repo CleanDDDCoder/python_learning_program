@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "A beginner-first Python practice curriculum with stable repository conventions"
 readme = "README.md"
 requires-python = ">=3.12"
-license = {text = "MIT"}
+license = "MIT"
 authors = [
     {name = "Python Learning Program", email = "learn@example.com"}
 ]
@@ -13,11 +13,12 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
-    "License :: OSI Approved :: MIT License",
     "Intended Audience :: Education",
 ]
 
-dependencies = []
+dependencies = [
+    "PyYAML>=6.0",
+]
 
 [project.optional-dependencies]
 dev = [
@@ -27,11 +28,13 @@ dev = [
 
 [project.scripts]
 pylearn = "pylearn.cli:main"
+pylearn-ci = "pylearn.ci.validate_yaml:main"
 
 [tool.pytest.ini_options]
 testpaths = ["lessons"]
 python_files = ["test_*.py"]
 norecursedirs = ["solutions", ".pylearn", ".git", ".venv", "build", "dist"]
+addopts = ["--import-mode=importlib"]
 
 [tool.ruff]
 target-version = "py312"
@@ -44,6 +47,10 @@ line-ending = "auto"
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "N", "UP", "B", "C4", "SIM"]
 ignore = ["E501"]
+
+[tool.setuptools.packages.find]
+include = ["pylearn*"]
+exclude = ["lessons*", "solutions*", "specs*"]
 
 [build-system]
 requires = ["setuptools>=61.0"]

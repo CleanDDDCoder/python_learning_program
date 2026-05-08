@@ -1,0 +1,8 @@
+title: Validation
+unsolved_state: test-fail
+concepts:
+  - validation
+  - conditionals
+  - exceptions
+difficulty: beginner
+infrastructure_tests: []

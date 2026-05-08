@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: A list comprehension can transform or filter values in one expression.
+  - level: 2
+    category: implementation
+    text: Put the expression before the for clause and the optional if clause at the end.

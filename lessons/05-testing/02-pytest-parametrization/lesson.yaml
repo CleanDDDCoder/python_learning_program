@@ -1,3 +1,8 @@
-title: "Pytest Parametrization"
-slug: "05-testing/02-pytest-parametrization"
-difficulty: beginner
+title: Pytest Parametrization
+unsolved_state: test-fail
+concepts:
+  - pytest
+  - parametrization
+  - conditionals
+difficulty: intermediate
+infrastructure_tests: []

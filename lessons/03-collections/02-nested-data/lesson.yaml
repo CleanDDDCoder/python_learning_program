@@ -1,0 +1,8 @@
+title: Nested Data
+unsolved_state: test-fail
+concepts:
+  - dictionaries
+  - lists
+  - nested-data
+difficulty: beginner
+infrastructure_tests: []

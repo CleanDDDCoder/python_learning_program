@@ -1,0 +1,8 @@
+title: Exceptions
+unsolved_state: test-fail
+concepts:
+  - exceptions
+  - validation
+  - dictionaries
+difficulty: beginner
+infrastructure_tests: []

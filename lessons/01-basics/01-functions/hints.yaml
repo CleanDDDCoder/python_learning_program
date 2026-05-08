@@ -1,7 +1,7 @@
 hints:
   - level: 1
     category: concept
-    text: A function returns a value using the `return` keyword.
+    text: A function sends a value back to its caller with return.
   - level: 2
     category: implementation
-    text: For `hello()`, use `return "Hello, World!"`. For `greet(name)`, use `return f"Hello, {name}!"`.
+    text: The personalized greeting should combine fixed text with the name argument.

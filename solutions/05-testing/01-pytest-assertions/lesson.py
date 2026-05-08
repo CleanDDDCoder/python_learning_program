@@ -1,13 +1,6 @@
-def add(a, b):
-    """Add two numbers."""
-    return a + b
+def has_prefix(text, prefix):
+    return text.startswith(prefix)
 
 
-def multiply(a, b):
-    """Multiply two numbers."""
-    return a * b
-
-
-def is_even(number):
-    """Check if a number is even."""
-    return number % 2 == 0
+def item_count(items):
+    return len(items)

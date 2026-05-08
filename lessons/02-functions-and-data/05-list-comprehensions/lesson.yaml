@@ -1,0 +1,8 @@
+title: List Comprehensions
+unsolved_state: test-fail
+concepts:
+  - comprehensions
+  - filtering
+  - transformation
+difficulty: beginner
+infrastructure_tests: []

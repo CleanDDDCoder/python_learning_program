@@ -1,0 +1,7 @@
+title: Slicing
+unsolved_state: test-fail
+concepts:
+  - lists
+  - slicing
+difficulty: beginner
+infrastructure_tests: []

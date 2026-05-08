@@ -1,3 +1,8 @@
-title: "Imports and Modules"
-slug: "06-modules-protocols-and-fakes/01-imports-and-modules"
-difficulty: beginner
+title: Imports and Modules
+unsolved_state: test-fail
+concepts:
+  - modules
+  - imports
+  - json
+difficulty: intermediate
+infrastructure_tests: []

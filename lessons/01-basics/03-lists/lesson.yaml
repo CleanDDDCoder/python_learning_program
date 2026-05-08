@@ -1,3 +1,8 @@
-title: "Lists Basics"
-slug: "01-basics/03-lists"
+title: Lists
+unsolved_state: test-fail
+concepts:
+  - lists
+  - indexing
+  - loops
 difficulty: beginner
+infrastructure_tests: []

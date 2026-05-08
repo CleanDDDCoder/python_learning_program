@@ -1,0 +1,8 @@
+title: File Reading
+unsolved_state: test-fail
+concepts:
+  - files
+  - pathlib
+  - strings
+difficulty: beginner
+infrastructure_tests: []

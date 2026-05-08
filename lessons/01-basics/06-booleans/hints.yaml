@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: Comparisons return True or False values that can drive branches.
+  - level: 2
+    category: implementation
+    text: Use >= for the age check and return one of two strings for the label.

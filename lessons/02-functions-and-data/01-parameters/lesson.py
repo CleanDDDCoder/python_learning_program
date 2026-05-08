@@ -1,18 +1,13 @@
-# This is the learner's starting point.
-# Implement the functions below to make the tests pass.
+"""Starter code for function parameters."""
 
 
-def add(a, b):
-    # TODO: Return the sum of a and b
-    pass
-
-
-def multiply(a, b):
-    # TODO: Return the product of a and b
-    pass
+def add(left, right):
+    """Return the sum of two values."""
+    # Your task: use both parameters in the calculation.
+    return 0
 
 
 def describe_person(name, age):
-    # TODO: Return a description string.
-    # Example: describe_person("Alice", 30) should return "Alice is 30 years old."
-    pass
+    """Return a short sentence about a person."""
+    # Your task: combine text with both arguments.
+    return name

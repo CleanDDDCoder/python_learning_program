@@ -1,0 +1,7 @@
+hints:
+  - level: 1
+    category: concept
+    text: A Protocol describes the methods an object must provide without requiring inheritance.
+  - level: 2
+    category: implementation
+    text: Loop through the notifiers, call notify, and combine the boolean results.
