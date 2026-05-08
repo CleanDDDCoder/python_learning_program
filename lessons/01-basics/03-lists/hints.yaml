@@ -1,0 +1,10 @@
+hints:
+  - level: 1
+    category: concept
+    text: Lists are ordered collections that can be accessed by index. Python uses zero-based indexing.
+  - level: 2
+    category: implementation
+    text: 'For first_element(lst), use lst[0]. For last_element(lst), use lst[-1]. For length(lst), use len(lst).'
+  - level: 3
+    category: debugging
+    text: Remember to handle empty lists - accessing lst[0] on an empty list will raise an IndexError.

@@ -4,10 +4,10 @@
 
 def hello():
     # TODO: Return the string "Hello, World!"
-    pass
+    return "Hello, World!"
 
 
 def greet(name):
     # TODO: Return a greeting string for the given name.
     # Example: greet("Alice") should return "Hello, Alice!"
-    pass
+    return f"Hello, {name}!"
